@@ -1,0 +1,23 @@
+{
+  "name": "aura-sound",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AURA SOUND — immersive 3D headphone storefront by Chandrakumar Vishanan",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "start": "vite --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.2.5",
+    "@fontsource-variable/sora": "^5.2.5",
+    "@fontsource/instrument-serif": "^5.2.5",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.7",
+    "vite-plugin-singlefile": "^2.3.0"
+  }
+}
